@@ -60,25 +60,23 @@
     row-gap: 5px;
 }
 
-.tab_content_item {
-    padding: 10px;
-    height: 30px;
-    color: white;
-    background: var(--black);
+.tab_content_block {
+    width: 700px;
     border: 1px solid var(--orange);
+    padding: 20px;
+    border-radius: 10px;
     text-align: center;
-    font-size: 20px;
-    cursor: pointer;
-    display: grid;
-    place-content: center;
+    display: none;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: 170px;
 }
 
-.tab_content_item_active {
-    background: var(--orange);
-    color: black;
-    font-weight: 600;
-    border: 1px solid white;
+.tab_content_block.active {
+    display: flex;
 }
+
 
 .tab_contents_block {
     display: flex;
